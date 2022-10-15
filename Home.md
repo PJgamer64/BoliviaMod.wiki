@@ -1,4 +1,4 @@
-Welcome to the Farmer's Delight wiki!
+## # Welcome to the Farmer's Delight wiki!
 
 Here you can find some general information about the mod: how its mechanics work, how to customize it, how to contribute to the project etc. This wiki is updated regularly as new things happen, so keep an eye out!
 
