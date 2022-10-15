@@ -1,6 +1,6 @@
-Bienvenidos a la Wiki del BoliviaMod!
+!Bienvenidos a la Wiki del BoliviaMod!
 
-Here you can find some general information about the mod: how its mechanics work, how to customize it, how to contribute to the project etc. This wiki is updated regularly as new things happen, so keep an eye out!
+Esta es una wiki de trabajo en progreso para el mod Minecraft BoliviaMod creado por el Studio Virtual Sonqo, BoliviaMod es una modificacion gratuita de Minecraft que busca añadir los aspectos culturales, gastronomicos, fauna, flora y mitologia de Bolivia a Minecraft.
 
 Disclaimer
 This wiki, unless otherwise stated, always refers to the latest version of the mod. If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
