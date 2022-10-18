@@ -1,0 +1,6 @@
+{{MobInfobox|salud=25 (12,5 Corazones)|comportamiento=Pasivo|spawn=Biomas montañosos|daño=3|armadura=0|drop=Ninguno|image1=GatoMontes.png}} 
+# Apariencia 
+Felino de gran tamaño, de color plomo con puntos muy similares a los de un jaguar, suele hacer merodear los bosques y montañas. 
+# Comportamiento 
+Al ser un Mob pasivo no atacara al jugador si este es provocado pero no conviene matarlo ya que no soltara drops, normalmente estara vagando en los biomas montañosos y los bosques, donde suele estar normalmente corriendo o sentado descansando, asi como los gatos en Minecraft vanilla el Gato Montés tiene una enemistad contra los creepers, a diferencia de los gatos comunes el Gato Montés hara dos ataques, pero tienes que tener cuidado ya que no siempre los llega a matar. Como todo felino tambien atacara los conejos y los pollos, si bien tenerlo cerca ayudara a que los creepers sean eliminados, el riesgo es que estallen y que no podras tener una granja de pollos, es un animal salvaje asi que no se puede domar pero se lo puede atraer con carne cruda. 
+# Galeria
