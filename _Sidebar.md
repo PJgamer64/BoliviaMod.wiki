@@ -1,1 +1,1 @@
-# Home
+# [Home](https://github.com/PJgamer64/BoliviaMod/wiki)
